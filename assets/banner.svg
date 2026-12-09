@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="José Minelli — Desenvolvedor de Software Full Stack">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07110D"/>
+      <stop offset="1" stop-color="#0D1B15"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.85" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#43CB9C" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#43CB9C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.05" cy="1" r="0.5">
+      <stop offset="0" stop-color="#1A4D3B" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#1A4D3B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6AE5BB"/>
+      <stop offset="1" stop-color="#36A880"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#43CB9C" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <clipPath id="round"><rect width="1200" height="320" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glow1)"/>
+    <rect width="1200" height="320" fill="url(#glow2)"/>
+
+    <!-- texto -->
+    <text x="72" y="92" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="20" fill="#43CB9C">&gt; olá, eu sou</text>
+    <text x="70" y="172" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="78" font-weight="800" fill="#E8FBF4" letter-spacing="-1.5">José Minelli</text>
+    <rect x="72" y="192" width="96" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="72" y="238" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="29" font-weight="600" fill="#6AE5BB">Desenvolvedor de Software Full Stack</text>
+    <text x="72" y="276" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="18" fill="#E8FBF4" fill-opacity="0.6">Vue · TypeScript · PHP · Flutter · Unity · Whiskline Studio</text>
+
+    <!-- janela de código decorativa -->
+    <g transform="translate(790 56)">
+      <rect width="340" height="208" rx="14" fill="#0D1B15" fill-opacity="0.85" stroke="#43CB9C" stroke-opacity="0.35"/>
+      <circle cx="24" cy="24" r="6" fill="#43CB9C" fill-opacity="0.9"/>
+      <circle cx="46" cy="24" r="6" fill="#43CB9C" fill-opacity="0.5"/>
+      <circle cx="68" cy="24" r="6" fill="#43CB9C" fill-opacity="0.25"/>
+      <g font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="17">
+        <text x="26" y="68"><tspan fill="#6AE5BB">const</tspan><tspan fill="#E8FBF4"> dev = {</tspan></text>
+        <text x="48" y="96"><tspan fill="#E8FBF4" fill-opacity="0.65">nome:</tspan><tspan fill="#43CB9C"> "José"</tspan><tspan fill="#E8FBF4">,</tspan></text>
+        <text x="48" y="124"><tspan fill="#E8FBF4" fill-opacity="0.65">foco:</tspan><tspan fill="#43CB9C"> "design + código"</tspan><tspan fill="#E8FBF4">,</tspan></text>
+        <text x="48" y="152"><tspan fill="#E8FBF4" fill-opacity="0.65">estúdio:</tspan><tspan fill="#43CB9C"> "Whiskline"</tspan><tspan fill="#E8FBF4">,</tspan></text>
+        <text x="26" y="180" fill="#E8FBF4">};</text>
+      </g>
+    </g>
+  </g>
+</svg>

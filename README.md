@@ -1,159 +1,130 @@
 <div align="center">
-  <img alt="Header" src="https://raw.githubusercontent.com/joseminelli/joseminelli/main/img/banner.png" width="100%"/>
-  <br><br>
-  <h2>Desenvolvedor de Software Full Stack</h2>
+  <img alt="José Minelli — Desenvolvedor de Software Full Stack" src="assets/banner.svg" width="100%"/>
 </div>
 
-Focado em transformar ideias e requisitos complexos em sistemas funcionais, performáticos e bem estruturados. Experiência no desenvolvimento de ponta a ponta em plataformas web corporativas, modernização de sistemas legados, criação de aplicativos e jogos, sempre com foco em qualidade de código, arquitetura e usabilidade.
+<br>
 
-### Principais Frentes de Atuação:
+Desenvolvo sistemas web de ponta a ponta, com **PHP** no backend e **Vue.js**, **Angular** e **Next.js** no front, e crio apps e jogos no **[Whiskline Studio](https://whisklinestudio.com)**. Já publiquei na **Steam** e na **Google Play**, sempre com foco em qualidade de código, arquitetura e usabilidade.
 
-* Desenvolvimento e evolução de sistemas web complexos, atuando com PHP no backend e interfaces dinâmicas com TypeScript, Vue.js, Angular e Next.js.
-* Modernização, refatoração de código e atualização estrutural de plataformas legadas.
+### O que faço
+
+* Evolução de sistemas web complexos, com PHP no backend e interfaces em TypeScript, Vue.js, Angular e Next.js.
+* Modernização, refatoração e atualização estrutural de plataformas legadas.
 * Criação e integração de APIs RESTful e modelagem de bancos de dados relacionais.
-* Criação de aplicativos mobile com Flutter e projetos de jogos como hobby, explorando novas tecnologias e arquiteturas.
-* Padronização de ambientes consistentes utilizando Docker e controle de versão com Git.
-* Participação ativa na tomada de decisões técnicas, boas práticas e aprendizado contínuo.
+* Aplicativos mobile com Flutter e jogos com Unity e Unreal Engine.
+* Ambientes padronizados com Docker e versionamento com Git.
 
 <br>
 
-<div align="center">
-  <a href="https://whisklinestudio.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/joseminelli/joseminelli/refs/heads/main/img/portifolionovo.png" alt="Portfólio" width="100%">
-  </a>
-</div>
+## Whiskline Studio
+
+<table>
+  <tr>
+    <td width="38%" align="center">
+      <a href="https://whisklinestudio.com"><img src="assets/whiskline-lettering.webp" alt="Whiskline Studio" width="240"/></a>
+    </td>
+    <td>
+      <b>Onde o design encontra o código.</b><br>
+      Estúdio que desenvolve jogos, sites e aplicativos.<br><br>
+      <a href="https://whisklinestudio.com"><b>whisklinestudio.com</b></a> ·
+      <a href="https://store.steampowered.com/search/?developer=Whiskline%20Studio">Steam</a> ·
+      <a href="https://github.com/Whiskline-Studio">GitHub</a>
+    </td>
+  </tr>
+</table>
 
 <br>
 
-## Principais Projetos
+## Projetos
 
-### Tales of Bloomrise
-<p align="center">
-  <a href="https://store.steampowered.com/app/4383630/Tales_of_Bloomrise/" target="_blank">
-    <img src="https://i.imgur.com/GeB4tQn.png" alt="Tales of Bloomrise" width="70%" style="max-width: 600px; border-radius: 8px;"/>
-  </a>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://store.steampowered.com/app/4383630/Tales_of_Bloomrise/"><img src="assets/tales.webp" alt="Tales of Bloomrise" width="100%"/></a>
+      <h3>Tales of Bloomrise</h3>
+      RPG de aventura: Rayy, uma jovem aventureira da vila de Bloomrise, descobre segredos antigos e dungeons perigosas.<br><br>
+      <a href="https://store.steampowered.com/app/4383630/Tales_of_Bloomrise/">Steam</a> ·
+      <a href="https://play.google.com/store/apps/details?id=com.minelli.talesofbloomrise">Google Play</a> ·
+      <a href="https://wiki.talesofbloomrise.com">Wiki</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://play.google.com/store/apps/details?id=com.whisklinestudio.receyta"><img src="assets/receyta.webp" alt="Receyta" width="100%"/></a>
+      <h3>Receyta</h3>
+      Guarde o que você realmente cozinha, planeje a semana e deixe a lista de compras se montar sozinha a partir das receitas escolhidas.<br><br>
+      <a href="https://play.google.com/store/apps/details?id=com.whisklinestudio.receyta">Google Play</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://store.steampowered.com/app/2707960/Quantum_Drive/"><img src="assets/quantumdrive.webp" alt="Quantum Drive" width="100%"/></a>
+      <h3>Quantum Drive</h3>
+      Jogo de corrida feito na Unreal Engine 5.<br><br>
+      <a href="https://store.steampowered.com/app/2707960/Quantum_Drive/">Steam</a> ·
+      <a href="https://github.com/joseminelli/QuantumDrive">GitHub</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/joseminelli/adote-sua-patinha"><img src="assets/adote.webp" alt="Adote sua Patinha" width="100%"/></a>
+      <h3>Adote sua Patinha</h3>
+      Plataforma web que facilita o encontro entre pets resgatados e pessoas interessadas em adotar.<br><br>
+      <a href="https://github.com/joseminelli/adote-sua-patinha">GitHub</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/purrcafe.webp" alt="Purr Cafe" width="100%"/>
+      <h3>Purr Cafe</h3>
+      Jogo mobile em C# ambientado em uma cafeteria de gatos.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.behance.net/gallery/205064669/ComunicATIVA-app-design"><img src="assets/comunicativa.webp" alt="ComunicATIVA" width="100%"/></a>
+      <h3>ComunicATIVA</h3>
+      Aplicativo assistivo em Flutter, com foco em acessibilidade e comunicação.<br><br>
+      <a href="https://www.behance.net/gallery/205064669/ComunicATIVA-app-design">Behance</a>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+## Código aberto
+
+| Projeto | O que é | Stack |
+| --- | --- | --- |
+| [AsciiFish](https://github.com/joseminelli/AsciiFish) | Um aquário em arte ASCII que vive no seu desktop do Windows | Flutter · Dart |
+| [Wiki de Tales of Bloomrise](https://github.com/joseminelli/WikiTalesOfBloomrise) | Wiki do jogo em 9 idiomas, com busca e modo spoiler | Astro · Pagefind |
+| [CS2-Live](https://github.com/joseminelli/CS2-Live) | Painel de partidas de CS2 ao vivo | Vue · Node |
+| [OneHundred](https://github.com/joseminelli/OneHundred) | Busca de jogos (IGDB) para montar sua lista de completionist | Vue · Supabase |
+| [Conversor](https://github.com/joseminelli/Conversor) | Conversor de arquivos na web | Vue · TypeScript · Python |
+| [Blackfy_API](https://github.com/joseminelli/Blackfy_API) | API REST com rotas organizadas e Dapper | ASP.NET Core · PostgreSQL |
+
+<br>
+
+## Tecnologias
+
+<p align="center"><sub><b>FRONT-END</b></sub><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="vuejs" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" alt="angular" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="nextjs" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html5" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" width="42" height="42"/>
 </p>
 
-Assuma o papel de Rayy, uma jovem aventureira que mora na pacata vila de Bloomrise. O que começa como uma busca por uma aventura rapidamente se transforma em uma grande jornada quando segredos antigos e dungeons perigosas são revelados sob a superfície tranquila da vila.  
-Disponível na **[Steam](https://store.steampowered.com/app/4383630/Tales_of_Bloomrise/)** e na **[Google Play](https://play.google.com/store/apps/details?id=com.minelli.talesofbloomrise)**.
-
----
-
-### Receyta
-
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.whisklinestudio.receyta" target="_blank">
-    <img src="https://i.imgur.com/I76fHF8.png" alt="Receyta" width="70%" style="max-width: 320px; border-radius: 8px;"/>
-  </a>
+<p align="center"><sub><b>BACK-END</b></sub><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="nodejs" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="mysql" width="42" height="42"/>
 </p>
 
-Guarde o que você realmente cozinha, planeje a semana e deixe a lista de compras se montar sozinha a partir das receitas que você escolheu fazer.
-**[Link da Google Play](https://play.google.com/store/apps/details?id=com.whisklinestudio.receyta)**.
+<p align="center"><sub><b>MOBILE E JOGOS</b></sub><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="flutter" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="dart" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg" alt="unity" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unrealengine/unrealengine-original.svg" alt="unrealengine" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="42" height="42"/>
+</p>
+
+<p align="center"><sub><b>FERRAMENTAS</b></sub><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" alt="intellij" width="42" height="42"/>
+</p>
 
 <br>
 
----
-
-### Quantum Drive & Adote sua Patinha
-
-<div align="center">
-  <a href="https://store.steampowered.com/app/2707960/Quantum_Drive/" target="_blank">
-    <img src="https://raw.githubusercontent.com/joseminelli/joseminelli/main/img/unrealCover.png" alt="Quantum Drive" width="48%" style="max-width: 420px; border-radius: 6px;"/>
-  </a>
-  <a href="https://github.com/joseminelli/adote-sua-patinha" target="_blank">
-    <img src="https://raw.githubusercontent.com/joseminelli/joseminelli/main/img/pets.png" alt="Adote sua patinha" width="48%" style="max-width: 420px; border-radius: 6px;"/>
-  </a>
-</div>
-
-* **Quantum Drive:** Jogo de corrida desenvolvido na Unreal Engine 5 e publicado na **[Steam](https://store.steampowered.com/app/2707960/Quantum_Drive/)**.
-* **Adote sua Patinha:** Plataforma web com o propósito de facilitar o encontro de pets resgatados com pessoas interessadas em adoção. **[Ver no GitHub](https://github.com/joseminelli/adote-sua-patinha)**.
-
----
-
-### Purr Cafe & ComunicATIVA
-
-<div align="center">
-  <a href="https://drive.google.com/file/d/169OuvYzyZYqSmg7uHuIRu-n-IGT465cd/view?usp=drive_link" target="_blank">
-    <img src="https://i.imgur.com/FCEZKDa.png" alt="Purr Cafe" width="48%" style="max-width: 420px; border-radius: 6px;"/>
-  </a>
-  <a href="https://www.behance.net/gallery/205064669/ComunicATIVA-app-design" target="_blank">
-    <img src="https://raw.githubusercontent.com/joseminelli/joseminelli/refs/heads/main/img/comunicativa.png" alt="ComunicATIVA" width="48%" style="max-width: 420px; border-radius: 6px;"/>
-  </a>
-</div>
-
-* **Purr Cafe:** Jogo mobile desenvolvido em C#. **[Baixar APK](https://drive.google.com/file/d/169OuvYzyZYqSmg7uHuIRu-n-IGT465cd/view?usp=drive_link)**.
-* **ComunicATIVA:** Aplicativo assistivo desenvolvido em Flutter com foco em acessibilidade e comunicação. **[Ver no Behance](https://www.behance.net/gallery/205064669/ComunicATIVA-app-design)** | **[Baixar APK](https://drive.google.com/file/d/1d5G4_RPJerEECp2xDWUSLaBMmAt-B_nf/view?usp=drive_link)**.
-
-## Linguagens e Ferramentas
-
-
-<div align="center">
-
-<code><a href="https://www.php.net/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://www.typescriptlang.org/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://vuejs.org/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://angular.io/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://nextjs.org/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://flutter.dev/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://docs.microsoft.com/pt-br/dotnet/csharp/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://www.w3schools.com/js/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://nodejs.org/en/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://pt-br.reactjs.org/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://www.docker.com/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://git-scm.com/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://www.postgresql.org/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://www.mysql.com/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://www.python.org/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://www.java.com/pt-BR/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://openjfx.io/" target="_blank"><img height="40" src="https://github.com/joaopauloaramuni/joaopauloaramuni/blob/main/img/javafx.png?raw=true"/></a></code>
-&nbsp;
-<code><a href="https://www.open-std.org/jtc1/sc22/wg14/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://isocpp.org/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://www.w3schools.com/html/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://www.w3schools.com/css/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://jquery.com/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jquery/jquery-plain-wordmark.svg"/></a></code>
-&nbsp;
-<code><a href="https://www.lua.org/download.html" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://unity.com/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://www.unrealengine.com" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unrealengine/unrealengine-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://code.visualstudio.com/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-original.svg"/></a></code>
-&nbsp;
-<code><a href="https://www.jetbrains.com/idea/" target="_blank"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg"/></a></code>
-
-</div>
-<br>
-
-<br>
-
-## Contato e Redes
+## Contato
 
 <div align="center">
   <a href="https://www.linkedin.com/in/joseminelli/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:joseminelli04@gmail.com" target="_blank"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/joseminelli" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://www.behance.net/joseminelli" target="_blank"><img alt="Behance" src="https://img.shields.io/badge/Behance-053EFF?style=for-the-badge&logo=behance&logoColor=white"/></a>
   <a href="https://store.steampowered.com/search/?developer=Whiskline%20Studio" target="_blank"><img alt="Steam" src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white"/></a>
+  <a href="https://whisklinestudio.com" target="_blank"><img alt="Whiskline Studio" src="https://img.shields.io/badge/Whiskline%20Studio-43CB9C?style=for-the-badge&logoColor=07110D&labelColor=07110D"/></a>
 </div>
