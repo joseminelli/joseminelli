@@ -22,7 +22,6 @@ Desenvolvo sistemas web de ponta a ponta, com **PHP** no backend e **Vue.js**, *
   <a href="https://whisklinestudio.com">
     <img src="assets/whiskline-icon.webp" alt="Mascote do Whiskline Studio" width="110"/>
   </a>
-  <br>
   <a href="https://whisklinestudio.com">
     <img src="assets/whiskline-lettering.webp" alt="Whiskline Studio" width="280"/>
   </a>
