@@ -34,7 +34,7 @@
     <rect x="72" y="184" width="96" height="5" rx="2.5" fill="url(#accent)"/>
     <text x="72" y="232" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="600" fill="#6AE5BB">Do código ao lançamento:</text>
     <text x="72" y="266" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="600" fill="#E8FBF4">jogos, apps e sistemas web.</text>
-    <text x="72" y="304" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="16" fill="#E8FBF4" fill-opacity="0.55">Vue · TypeScript · PHP · Flutter · Unity · Unreal</text>
+    <text x="72" y="304" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="16" fill="#E8FBF4" fill-opacity="0.55">TypeScript · C# · Vue · Flutter · Unity · Unreal</text>
 
     <!-- terminal: o que já foi lançado -->
     <g transform="translate(716 74)">

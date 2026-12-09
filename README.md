@@ -4,11 +4,11 @@
 
 <br>
 
-Desenvolvo sistemas web de ponta a ponta, com **PHP** no backend e **Vue.js**, **Angular** e **Next.js** no front, e crio apps e jogos no **[Whiskline Studio](https://whisklinestudio.com)**. Já publiquei na **Steam** e na **Google Play**, sempre com foco em qualidade de código, arquitetura e usabilidade.
+Desenvolvo sistemas web de ponta a ponta, com **C#** e **TypeScript** no backend e **Vue.js**, **Angular** e **Next.js** no front, e crio apps e jogos no **[Whiskline Studio](https://whisklinestudio.com)**. Já publiquei na **Steam** e na **Google Play**, sempre com foco em qualidade de código, arquitetura e usabilidade.
 
 ### O que faço
 
-* Evolução de sistemas web complexos, com PHP no backend e interfaces em TypeScript, Vue.js, Angular e Next.js.
+* Evolução de sistemas web complexos, com C# e TypeScript no backend e interfaces em Vue.js, Angular e Next.js.
 * Modernização, refatoração e atualização estrutural de plataformas legadas.
 * Criação e integração de APIs RESTful e modelagem de bancos de dados relacionais.
 * Aplicativos mobile com Flutter e jogos com Unity e Unreal Engine.
@@ -110,7 +110,7 @@ Desenvolvo sistemas web de ponta a ponta, com **PHP** no backend e **Vue.js**, *
 </p>
 
 <p align="center"><sub><b>BACK-END</b></sub><br>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="nodejs" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="mysql" width="42" height="42"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="nodejs" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="mysql" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="42" height="42"/>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="42" height="42"/>
 </p>
 
 <p align="center"><sub><b>MOBILE E JOGOS</b></sub><br>
