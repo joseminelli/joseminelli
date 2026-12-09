@@ -34,6 +34,8 @@ Desenvolvo sistemas web de ponta a ponta, com **C#** e **TypeScript** no backend
   &nbsp;·&nbsp;
   <a href="https://store.steampowered.com/search/?developer=Whiskline%20Studio">Steam</a>
   &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/whisklinestudio">Instagram</a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/Whiskline-Studio">GitHub</a>
 </div>
 
