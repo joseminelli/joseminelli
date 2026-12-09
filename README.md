@@ -49,13 +49,15 @@ Desenvolvo sistemas web de ponta a ponta, com **C#** e **TypeScript** no backend
       RPG de aventura: Rayy, uma jovem aventureira da vila de Bloomrise, descobre segredos antigos e dungeons perigosas.<br><br>
       <a href="https://store.steampowered.com/app/4383630/Tales_of_Bloomrise/">Steam</a> ·
       <a href="https://play.google.com/store/apps/details?id=com.minelli.talesofbloomrise">Google Play</a> ·
+      <a href="https://talesofbloomrise.com">Site</a> ·
       <a href="https://wiki.talesofbloomrise.com">Wiki</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://play.google.com/store/apps/details?id=com.whisklinestudio.receyta"><img src="assets/receyta.webp" alt="Receyta" width="100%"/></a>
       <h3>Receyta</h3>
       Guarde o que você realmente cozinha, planeje a semana e deixe a lista de compras se montar sozinha a partir das receitas escolhidas.<br><br>
-      <a href="https://play.google.com/store/apps/details?id=com.whisklinestudio.receyta">Google Play</a>
+      <a href="https://play.google.com/store/apps/details?id=com.whisklinestudio.receyta">Google Play</a> ·
+      <a href="https://receyta.whisklinestudio.com">Site</a>
     </td>
   </tr>
   <tr>
@@ -63,8 +65,7 @@ Desenvolvo sistemas web de ponta a ponta, com **C#** e **TypeScript** no backend
       <a href="https://store.steampowered.com/app/2707960/Quantum_Drive/"><img src="assets/quantumdrive.webp" alt="Quantum Drive" width="100%"/></a>
       <h3>Quantum Drive</h3>
       Jogo de corrida feito na Unreal Engine 5.<br><br>
-      <a href="https://store.steampowered.com/app/2707960/Quantum_Drive/">Steam</a> ·
-      <a href="https://github.com/joseminelli/QuantumDrive">GitHub</a>
+      <a href="https://store.steampowered.com/app/2707960/Quantum_Drive/">Steam</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/joseminelli/adote-sua-patinha"><img src="assets/adote.webp" alt="Adote sua Patinha" width="100%"/></a>
@@ -75,9 +76,10 @@ Desenvolvo sistemas web de ponta a ponta, com **C#** e **TypeScript** no backend
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/purrcafe.webp" alt="Purr Cafe" width="100%"/>
+      <a href="https://drive.google.com/file/d/1H3Xu6wD_7IdjvI66SiVU5i-uJpP7pq8t/view?usp=sharing"><img src="assets/purrcafe.webp" alt="Purr Cafe" width="100%"/></a>
       <h3>Purr Cafe</h3>
-      Jogo mobile em C# ambientado em uma cafeteria de gatos.
+      Jogo mobile em C# ambientado em uma cafeteria de gatos.<br><br>
+      <a href="https://drive.google.com/file/d/1H3Xu6wD_7IdjvI66SiVU5i-uJpP7pq8t/view?usp=sharing">Baixar APK</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://www.behance.net/gallery/205064669/ComunicATIVA-app-design"><img src="assets/comunicativa.webp" alt="ComunicATIVA" width="100%"/></a>
