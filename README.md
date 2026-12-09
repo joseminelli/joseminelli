@@ -1,5 +1,5 @@
 <div align="center">
-  <img alt="Header" src="https://github.com/joseminelli/joseminelli/blob/main/img/banner.png" width="100%"/>
+  <img alt="Header" src="https://raw.githubusercontent.com/joseminelli/joseminelli/main/img/banner.png" width="100%"/>
   <br><br>
   <h2>Desenvolvedor de Software Full Stack</h2>
 </div>
@@ -43,7 +43,7 @@ Disponível na **[Steam](https://store.steampowered.com/app/4383630/Tales_of_Blo
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.whisklinestudio.receyta" target="_blank">
-    <img src="https://i.imgur.com/I76fHF8.png" alt="ShowBook" width="70%" style="max-width: 320px; border-radius: 8px;"/>
+    <img src="https://i.imgur.com/I76fHF8.png" alt="Receyta" width="70%" style="max-width: 320px; border-radius: 8px;"/>
   </a>
 </p>
 
@@ -58,10 +58,10 @@ Guarde o que você realmente cozinha, planeje a semana e deixe a lista de compra
 
 <div align="center">
   <a href="https://store.steampowered.com/app/2707960/Quantum_Drive/" target="_blank">
-    <img src="https://github.com/joseminelli/joseminelli/blob/main/img/unrealCover.png" alt="Quantum Drive" width="48%" style="max-width: 420px; border-radius: 6px;"/>
+    <img src="https://raw.githubusercontent.com/joseminelli/joseminelli/main/img/unrealCover.png" alt="Quantum Drive" width="48%" style="max-width: 420px; border-radius: 6px;"/>
   </a>
   <a href="https://github.com/joseminelli/adote-sua-patinha" target="_blank">
-    <img src="https://github.com/joseminelli/joseminelli/blob/main/img/pets.png" alt="Adote sua patinha" width="48%" style="max-width: 420px; border-radius: 6px;"/>
+    <img src="https://raw.githubusercontent.com/joseminelli/joseminelli/main/img/pets.png" alt="Adote sua patinha" width="48%" style="max-width: 420px; border-radius: 6px;"/>
   </a>
 </div>
 
@@ -156,11 +156,4 @@ Guarde o que você realmente cozinha, planeje a semana e deixe a lista de compra
   <a href="https://github.com/joseminelli" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://www.behance.net/joseminelli" target="_blank"><img alt="Behance" src="https://img.shields.io/badge/Behance-053EFF?style=for-the-badge&logo=behance&logoColor=white"/></a>
   <a href="https://store.steampowered.com/search/?developer=Whiskline%20Studio" target="_blank"><img alt="Steam" src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white"/></a>
-</div>
-
-<br>
-
-<div align="center">
-  <img alt="Profile visitors" src="https://komarev.com/ghpvc/?username=joseminelli&color=blue"/>
-  <img alt="GitHub stars" src="https://img.shields.io/github/stars/joseminelli?style=social"/>
 </div>
