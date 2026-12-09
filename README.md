@@ -18,20 +18,25 @@ Desenvolvo sistemas web de ponta a ponta, com **PHP** no backend e **Vue.js**, *
 
 ## Whiskline Studio
 
-<table>
-  <tr>
-    <td width="38%" align="center">
-      <a href="https://whisklinestudio.com"><img src="assets/whiskline-lettering.webp" alt="Whiskline Studio" width="240"/></a>
-    </td>
-    <td>
-      <b>Onde o design encontra o código.</b><br>
-      Estúdio que desenvolve jogos, sites e aplicativos.<br><br>
-      <a href="https://whisklinestudio.com"><b>whisklinestudio.com</b></a> ·
-      <a href="https://store.steampowered.com/search/?developer=Whiskline%20Studio">Steam</a> ·
-      <a href="https://github.com/Whiskline-Studio">GitHub</a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://whisklinestudio.com">
+    <img src="assets/whiskline-icon.webp" alt="Mascote do Whiskline Studio" width="110"/>
+  </a>
+  <br>
+  <a href="https://whisklinestudio.com">
+    <img src="assets/whiskline-lettering.webp" alt="Whiskline Studio" width="280"/>
+  </a>
+  <br><br>
+  <b>Onde o design encontra o código.</b>
+  <br>
+  Estúdio que desenvolve jogos, sites e aplicativos.
+  <br><br>
+  <a href="https://whisklinestudio.com"><b>whisklinestudio.com</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://store.steampowered.com/search/?developer=Whiskline%20Studio">Steam</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Whiskline-Studio">GitHub</a>
+</div>
 
 <br>
 
